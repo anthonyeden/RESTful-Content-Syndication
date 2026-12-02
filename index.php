@@ -922,7 +922,7 @@ class RESTfulSyndication {
             'post_author' => $author,
             'post_date' => $post['date'],
             'post_date_gmt' => $post['date_gmt'],
-            'post_content' => $html,
+            'post_content' => wp_slash($html),
             'post_title' => $post['title']['rendered'],
             'post_excerpt' => strip_tags($post['excerpt']['rendered']),
             'post_status' => $post_status,
