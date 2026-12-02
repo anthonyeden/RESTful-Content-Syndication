@@ -59,6 +59,14 @@ You may be able to sponsor feature development. Email us here with your feature 
 
 == Changelog ==
 
+= 1.7.2 =
+
+* Fix DOM manipulation in PHP 8 when embedding audio, iframes, socials, etc.
+* Ignore Incoming Posts Containing Certain Text: Also check the incoming author terms
+* Ignore Incoming Posts Containing Certain Text: Only process for 'pull' syndication (not push)
+* Fix the encoding in the content_raw field
+* Fix an issue where Block-embedded HTML tags in incoming data was improperly unslashed before being inserted.
+
 = 1.7.1 =
 
 * Display logged errors when running manually via GUI
