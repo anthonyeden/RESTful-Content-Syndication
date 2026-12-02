@@ -1085,8 +1085,9 @@ class RESTfulSyndication {
                     $post_type,
                     'content_raw',
                     [
-                        'get_callback' => function (array $post) {
-                            return $post['content']['raw'];
+                        'get_callback' => function (array $post_arr) {
+                            $post = get_post($post_arr['id']);
+                            return $post->post_content;
                         },
                     ]
                 );
